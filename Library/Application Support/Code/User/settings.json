@@ -7,6 +7,7 @@
   },
   "chat.viewSessions.enabled": false,
   "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.experimentalGpuAcceleration": "on",
   "editor.formatOnSave": true,
   "editor.formatOnSaveMode": "file",
   "editor.quickSuggestions": {
